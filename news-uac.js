@@ -44,14 +44,5 @@ window.NEWS_UAC=[
   "media": "photo",
   "url": "https://t.me/ChemistryUAC/847",
   "img": "assets/news/847.jpg"
- },
- {
-  "id": "845",
-  "date": "2026-11-15",
-  "title": "SN2: orqadan hujum",
-  "text": "SN2 bir bosqichda ketadi. OH⁻ uglerodga bromning qarshi tomonidan hujum qiladi. O‘tish holatida C–Br uzilayotgan, C–O esa endi hosil bo‘layotgan bo‘ladi. Qolgan uch guruh soyabon kabi…",
-  "media": "video",
-  "url": "https://t.me/ChemistryUAC/845",
-  "img": "assets/news/845.jpg"
  }
 ];
